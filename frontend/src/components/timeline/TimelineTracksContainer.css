@@ -1,0 +1,12 @@
+.timeline-tracks-container {
+  min-height: 100%;
+}
+
+.empty-tracks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--color-text-secondary);
+}
+

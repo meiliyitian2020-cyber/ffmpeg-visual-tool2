@@ -1,0 +1,54 @@
+.property-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.property-field-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.property-field-hint {
+  font-size: 12px;
+  cursor: help;
+  opacity: 0.6;
+}
+
+.property-field-input-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.property-field-input {
+  flex: 1;
+  padding: 8px 12px;
+  background-color: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  color: var(--color-text-primary);
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.property-field-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.property-field-input::-webkit-inner-spin-button,
+.property-field-input::-webkit-outer-spin-button {
+  opacity: 1;
+}
+
+.property-field-unit {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  min-width: 24px;
+}
+

@@ -1,0 +1,17 @@
+.module-library {
+  padding: 16px;
+}
+
+.module-library-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--color-text-primary);
+}
+
+.module-library-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+

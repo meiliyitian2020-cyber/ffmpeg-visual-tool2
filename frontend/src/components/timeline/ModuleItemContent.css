@@ -1,0 +1,15 @@
+.module-item-content {
+  padding: 8px;
+  width: 100%;
+  text-align: center;
+  color: var(--color-text-primary);
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.module-name {
+  font-weight: 500;
+}
+

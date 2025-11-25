@@ -1,0 +1,13 @@
+.timeline-ruler {
+  height: 40px;
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+}
+
+.timeline-ruler-content {
+  padding: 8px;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+

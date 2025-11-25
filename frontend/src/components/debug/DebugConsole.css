@@ -1,0 +1,30 @@
+.debug-console {
+    transition: transform 0.3s ease-in-out;
+}
+
+.debug-console.closed {
+    transform: translateY(100%);
+}
+
+.debug-console.open {
+    transform: translateY(0);
+}
+
+.debug-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.debug-actions button {
+    background: #444;
+    color: #fff;
+    border: 1px solid #666;
+    padding: 2px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.debug-actions button:hover {
+    background: #555;
+}

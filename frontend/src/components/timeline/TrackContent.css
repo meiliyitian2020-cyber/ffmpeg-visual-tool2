@@ -1,0 +1,15 @@
+.track-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #2a2a2a;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  /* 为绝对定位的子元素提供参照 */
+  width: 100%;
+  border-bottom: 1px solid #333;
+  padding: 0 10px;
+  gap: 2px;
+  /* 模块间隙 */
+}

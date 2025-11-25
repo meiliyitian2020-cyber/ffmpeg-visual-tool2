@@ -1,0 +1,70 @@
+.track-header {
+  width: 160px;
+  min-width: 160px;
+  padding: 8px;
+  background-color: var(--color-bg-tertiary);
+  border-right: 1px solid var(--color-border);
+  border-left: 4px solid transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.track-header.selected {
+  border-left-color: var(--color-accent);
+  background-color: var(--color-bg-primary);
+}
+
+.track-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.track-name {
+  font-weight: 500;
+  color: var(--color-text-primary);
+  font-size: 14px;
+}
+
+.track-type {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.track-header-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.track-action-button {
+  flex: 1;
+  padding: 4px 0;
+  background-color: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.track-action-button:not(:disabled):hover {
+  background-color: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+}
+
+.track-action-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.track-action-button.danger:not(:disabled):hover {
+  background-color: var(--color-error);
+  border-color: var(--color-error);
+}
+
